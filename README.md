@@ -56,7 +56,7 @@
 
 <p align="center">
   <img src="images/settings-ru-recognition.png" width="400" alt="Модели распознавания">
-  <img src="images/wizard-1.png" width="400" alt="Мастер первого запуска">
+  <img src="images/wizard-0.png" width="400" alt="Мастер первого запуска">
 </p>
 
 ## Сообщество
