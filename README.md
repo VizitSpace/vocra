@@ -5,96 +5,81 @@
 <h1 align="center">Vocra</h1>
 
 <p align="center">
-  <b>Free offline voice typing for Windows 10 and 11</b><br>
-  Press a hotkey, speak, and the text appears where your cursor is: Word, browser, Telegram, games and anything else.
+  <b>Бесплатный офлайн-набор текста голосом для Windows 10 и 11</b><br>
+  Нажмите сочетание клавиш, говорите — и текст появится там, где стоит курсор: в Word, браузере, Telegram, играх, где угодно.
 </p>
 
 <p align="center">
-  <a href="https://github.com/VizitSpace/vocra/releases/latest"><b>⬇ Download Vocra</b></a> ·
+  <a href="https://github.com/VizitSpace/vocra/releases/latest"><b>⬇ Скачать Vocra</b></a> ·
   <a href="https://t.me/VizitSpace">Telegram</a> ·
-  <a href="#русский">Русский</a>
+  <a href="#english">English</a>
 </p>
 
 <p align="center">
-  <img src="images/settings-en-general.png" width="760" alt="Vocra settings">
+  <img src="images/settings-ru-general.png" width="760" alt="Настройки Vocra">
 </p>
 
-## Why Vocra
+## Почему Vocra
 
-- 🔒 **Private.** Speech is recognized on your computer. Nothing is sent anywhere: no cloud, no accounts, no telemetry.
-- 🆓 **Free.** No ads, no subscriptions, no limits.
-- ⚡ **Fast on any PC.** Vocra picks the right speech model for your hardware and uses your graphics card when it can (NVIDIA, AMD, Intel).
-- 🌍 **About 100 languages.** Vocra can detect the language automatically, and you can switch it from the tray in one click.
+- 🔒 **Приватно.** Речь распознаётся на вашем компьютере. Ничего никуда не отправляется: ни облаков, ни аккаунтов, ни телеметрии.
+- 🆓 **Бесплатно.** Без рекламы, подписок и ограничений.
+- ⚡ **Быстро даже на слабых ПК.** Vocra сама подберёт модель распознавания под ваш компьютер и задействует видеокарту, если она есть (NVIDIA, AMD, Intel).
+- 🌍 **Около 100 языков.** Язык определяется автоматически, а переключить его можно в один клик из трея.
 
-## Features
+## Возможности
 
-- **Hotkey with two modes.** Hold the key while you speak, or press once to start and again to stop. Recording can stop by itself when you go quiet.
-- **Live indicator.** A small window with a sound wave shows listening → recognizing → done.
-- **Your clipboard stays safe.** Text is typed directly; if pasting is needed, your clipboard content is restored.
-- **Punctuation and capital letters** are added automatically.
-- **Voice commands:** "new line", "new paragraph", "comma", "delete that", "cancel" and more (English, Russian, Ukrainian).
-- **Personal dictionary** for names and terms that must be spelled exactly.
-- **Text shortcuts.** Say a phrase and get a signature, address or template.
-- **Local history** of your dictations. It's off by default and you can clear it with one click.
-- **App exclusions.** Vocra stays quiet in apps you choose, such as games.
-- **Microphone choice and test**, plus soft start and stop sounds.
-- **Starts with Windows** if you want it to.
-- **First-run wizard:** microphone → speech model → hotkey → try it.
-- **Light and dark theme** that follows Windows. Interface in English, Русский, Українська, Español, Deutsch, Português and 中文.
-- **Updates inside the app** with one click: "Update now". Your settings, dictionary and models are kept.
+- **Сочетание клавиш с двумя режимами:** удерживайте клавишу, пока говорите, или нажмите один раз для начала и ещё раз для конца. Запись может останавливаться сама, когда вы замолчали.
+- **Живой индикатор:** маленькое окно со звуковой волной показывает «слушаю → распознаю → готово».
+- **Буфер обмена не портится:** текст печатается напрямую, а если нужна вставка — содержимое буфера возвращается обратно.
+- **Знаки препинания и заглавные буквы** расставляются автоматически.
+- **Голосовые команды:** «новая строка», «новый абзац», «запятая», «удали последнее», «отмена» и другие (русский, украинский, английский).
+- **Личный словарь** для имён и терминов, которые должны писаться точно.
+- **Текстовые шаблоны:** скажите фразу — получите подпись, адрес или заготовку.
+- **История диктовок** хранится только на компьютере, выключена по умолчанию и очищается одной кнопкой.
+- **Исключения:** Vocra не мешает в выбранных программах, например в играх.
+- **Выбор и проверка микрофона**, мягкие звуки начала и конца записи.
+- **Автозапуск** вместе с Windows (по желанию).
+- **Мастер первого запуска:** микрофон → модель → сочетание клавиш → попробуйте.
+- **Светлая и тёмная тема** как в Windows. Интерфейс на русском, украинском, английском, испанском, немецком, португальском и китайском.
+- **Обновление прямо в программе** одной кнопкой «Обновить сейчас». Настройки, словарь и модели сохраняются.
 
-## Install
+## Установка
 
-1. Download `Vocra-Setup-<version>.exe` from the [latest release](https://github.com/VizitSpace/vocra/releases/latest).
-2. Run it and choose **Install** or **Portable** (portable puts the program in one folder, for example on a USB drive).
-   No administrator rights are needed. The right version for your PC (x64 or ARM64) is picked automatically.
-3. The wizard helps you download a speech model and try your first dictation.
+1. Скачайте `Vocra-Setup-<версия>.exe` из [последнего релиза](https://github.com/VizitSpace/vocra/releases/latest).
+2. Запустите и выберите **«Установить»** или **«Портативная копия»** (вся программа в одной папке, например на флешке).
+   Права администратора не нужны. Нужная версия (x64 или ARM64) выбирается автоматически.
+3. Мастер поможет скачать модель распознавания и попробовать первую диктовку.
 
-Speech models are downloaded once, inside the app. They range from 75 MB to 550 MB, and Vocra recommends the best one for your PC.
+Модели скачиваются один раз прямо в программе: от 75 до 550 МБ. Vocra подскажет, какая лучше подойдёт вашему компьютеру.
 
-## Screenshots
+## Скриншоты
 
 <p align="center">
-  <img src="images/settings-en-recognition.png" width="400" alt="Speech models">
-  <img src="images/wizard-1.png" width="400" alt="First-run wizard">
+  <img src="images/settings-ru-recognition.png" width="400" alt="Модели распознавания">
+  <img src="images/wizard-1.png" width="400" alt="Мастер первого запуска">
 </p>
 
-## Community
+## Сообщество
 
-Questions and ideas: **[t.me/VizitSpace](https://t.me/VizitSpace)**
+Вопросы и идеи: **[t.me/VizitSpace](https://t.me/VizitSpace)**
 
-Vocra is built on open-source components: whisper.cpp, Whisper.net, OpenAI Whisper models, NAudio and H.NotifyIcon (all under the MIT license).
+Vocra использует компоненты с открытым кодом: whisper.cpp, Whisper.net, модели Whisper от OpenAI, NAudio и H.NotifyIcon (лицензия MIT).
 
 ---
 
-<a id="русский"></a>
+<a id="english"></a>
 
-## Русский
+## English
 
-**Vocra — бесплатный офлайн-набор текста голосом для Windows 10 и 11.**
-Нажмите сочетание клавиш, говорите, и текст появится там, где стоит курсор: в Word, браузере, Telegram, играх, где угодно.
+**Vocra is free offline voice typing for Windows 10 and 11.** Press a hotkey, speak, and the text appears at your cursor in any app.
 
-- 🔒 **Приватно.** Речь распознаётся на вашем компьютере, ничего никуда не отправляется.
-- 🆓 **Бесплатно.** Без рекламы, подписок и ограничений.
-- ⚡ **Быстро даже на слабых ПК.** Программа сама подберёт модель и задействует видеокарту, если она есть.
-- 🌍 **Около 100 языков**, есть автоопределение языка.
+- 🔒 **Private:** speech is recognized on your PC, nothing is sent anywhere.
+- 🆓 **Free:** no ads, no subscriptions, no limits.
+- ⚡ **Fast on any PC:** picks the right model and uses your graphics card when it can.
+- 🌍 **About 100 languages** with automatic detection.
 
-Что умеет:
-- режимы «удерживать» и «нажать»;
-- индикатор с живой волной;
-- автоматические знаки препинания и заглавные буквы;
-- голосовые команды («новая строка», «запятая», «удали последнее», «отмена»);
-- личный словарь и текстовые шаблоны;
-- история диктовок;
-- исключения для приложений;
-- выбор и проверка микрофона;
-- автозапуск;
-- мастер первого запуска;
-- светлая и тёмная тема;
-- обновление прямо в программе.
+Features: hold or toggle hotkey with auto-stop on silence, live indicator, automatic punctuation, voice commands, personal dictionary, text shortcuts, local history, app exclusions, microphone test, autostart, first-run wizard, light and dark theme, one-click in-app updates. Interface in English, Русский, Українська, Español, Deutsch, Português and 中文.
 
-**Установка:** скачайте `Vocra-Setup-<версия>.exe` из [последнего релиза](https://github.com/VizitSpace/vocra/releases/latest), запустите его и выберите «Установить» или «Портативная копия». Права администратора не нужны.
-
-Вопросы и идеи: **[t.me/VizitSpace](https://t.me/VizitSpace)**
+**Install:** download `Vocra-Setup-<version>.exe` from the [latest release](https://github.com/VizitSpace/vocra/releases/latest), run it and choose a normal installation or a portable copy. No administrator rights are needed.
 
 <p align="center">© VizitSpace</p>
