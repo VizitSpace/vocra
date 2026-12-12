@@ -59,6 +59,13 @@
   <img src="images/wizard-0.png" width="400" alt="Мастер первого запуска">
 </p>
 
+## Другие программы VizitSpace
+
+| | |
+|---|---|
+| **[ISLORA](https://github.com/VizitSpace/islora)** | «Живой остров» вверху экрана Windows, как Dynamic Island: музыка, громкость, таймеры, загрузки, сообщения. |
+| **[Klira](https://github.com/VizitSpace/klira)** | Исправляет опечатки и неверную раскладку прямо во время набора. Бесплатно, без интернета. |
+
 ## Сообщество
 
 Вопросы и идеи: **[t.me/VizitSpace](https://t.me/VizitSpace)**
@@ -79,6 +86,8 @@ Vocra использует компоненты с открытым кодом: 
 - 🌍 **About 100 languages** with automatic detection.
 
 Features: hold or toggle hotkey with auto-stop on silence, live indicator, automatic punctuation, voice commands, personal dictionary, text shortcuts, local history, app exclusions, microphone test, autostart, first-run wizard, light and dark theme, one-click in-app updates. Interface in English, Русский, Українська, Español, Deutsch, Português and 中文.
+
+**Other VizitSpace apps:** [ISLORA](https://github.com/VizitSpace/islora), a live island at the top of the screen, and [Klira](https://github.com/VizitSpace/klira), typo and keyboard layout correction as you type.
 
 **Install:** download `Vocra-Setup-<version>.exe` from the [latest release](https://github.com/VizitSpace/vocra/releases/latest), run it and choose a normal installation or a portable copy. No administrator rights are needed.
 
