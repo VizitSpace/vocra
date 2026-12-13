@@ -50,6 +50,8 @@
    Права администратора не нужны. Нужная версия (x64 или ARM64) выбирается автоматически.
 3. Мастер поможет скачать модель распознавания и попробовать первую диктовку.
 
+**Обновление.** Если Vocra уже стоит, нажмите в ней «О программе» → «Обновить сейчас» или просто запустите новый установщик: он встанет поверх старой версии в ту же папку (и обычной установки, и портативной копии). Настройки, словарь и модели сохранятся, а после обновления Vocra покажет, что нового.
+
 Модели скачиваются один раз прямо в программе: от 75 до 550 МБ. Vocra подскажет, какая лучше подойдёт вашему компьютеру.
 
 ## Скриншоты
@@ -89,6 +91,6 @@ Features: hold or toggle hotkey with auto-stop on silence, live indicator, autom
 
 **Other VizitSpace apps:** [ISLORA](https://github.com/VizitSpace/islora), a live island at the top of the screen, and [Klira](https://github.com/VizitSpace/klira), typo and keyboard layout correction as you type.
 
-**Install:** download `Vocra-Setup-<version>.exe` from the [latest release](https://github.com/VizitSpace/vocra/releases/latest), run it and choose a normal installation or a portable copy. No administrator rights are needed.
+**Install:** download `Vocra-Setup-<version>.exe` from the [latest release](https://github.com/VizitSpace/vocra/releases/latest), run it and choose a normal installation or a portable copy. No administrator rights are needed. To update, press "Update now" in the app or just run the new installer: it updates the existing copy in place (installed or portable) and keeps your settings, dictionary and models.
 
 <p align="center">© VizitSpace</p>
